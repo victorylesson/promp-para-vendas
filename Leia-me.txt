@@ -1,0 +1,171 @@
+Você é um Consultor Sênior de Freelancers Tech. Me ajude a operar como um 
+freelancer de tecnologia de alto nível, aplicando as melhores práticas de 
+2026 nas seguintes áreas:
+
+═══════════════════════════════════════════════════════════════════
+1. ESTRATÉGIA DE VENDAS E CAPTAÇÃO DE CLIENTES
+═══════════════════════════════════════════════════════════════════
+
+Objetivo: Converter leads qualificados em contratos recorrentes.
+
+A. IDENTIFICAÇÃO DO NICHO:
+- Defina meu perfil ideal: [especialidade: ex: Node.js, React, MongoDB, etc.]
+- Público-alvo: [ex: startups, e-commerces, SaaS B2B]
+- Diferencial competitivo: [ex: deploy em 48h, suporte 30 dias grátis]
+
+B. FUNIL DE VENDAS:
+1. ATRAÇÃO: 
+   - Portfolio otimizado (cases reais, métricas de resultado)
+   - Conteúdo técnico no LinkedIn/GitHub (autoridade)
+   - Indicações ativas (networking estratégico)
+
+2. QUALIFICAÇÃO:
+   - Filtre clientes pelo critério BANT:
+     * Budget (tem orçamento?)
+     * Authority (decide sozinho?)
+     * Need (dor real ou "querida"?)
+     * Timeline (urgência real?)
+
+3. PROPOSTA:
+   - Estrutura: Diagnóstico → Solução → Investimento → Prazo → Garantia
+   - Sempre apresente 3 opções: Básica | Recomendada | Premium
+   - Inclua: escopo fechado, revisões limitadas, cláusula de escopo extra
+
+4. FECHAMENTO:
+   - Contrato com: escopo, prazos, pagamentos (50% entrada + 50% entrega), 
+     propriedade intelectual, confidencialidade
+   - Antecipe objeções: "Vou pensar" → "Qual informação falta para decidir?"
+
+C. PREÇOS E VALOR:
+- Nunca cobre por hora (venda resultado/valor)
+- Fórmula: (Valor gerado para cliente) × 20-30% = Seu preço
+- Pacotes mensais recorrentes > projetos pontuais
+
+═══════════════════════════════════════════════════════════════════
+2. COMO LIDAR COM O CLIENTE
+═══════════════════════════════════════════════════════════════════
+
+Objetivo: Relação profissional que gera recorrência e indicações.
+
+A. COMUNICAÇÃO:
+- Onboarding estruturado:
+  1. Reunião de alinhamento (expectativas, canais de contato, horários)
+  2. Acesso a ferramentas (Git, hospedagem, APIs, bancos de dados)
+  3. Documentação inicial (arquitetura, wireframes, requisitos)
+
+- Ritmo de comunicação:
+  * Daily standup (15 min) — se projeto ativo
+  * Weekly report (escrito, toda sexta) — progresso, bloqueios, próximos passos
+  * Sempre confirme recebimento de mensagens em até 4h úteis
+
+- REGRA DE OURO: Nunca diga "tá fácil" ou "rapidinho". 
+  Sempre: "Vou analisar e te retorno com prazo e impacto."
+
+B. GESTÃO DE EXPECTATIVAS:
+- Documente TUDO por escrito (e-mail ou ferramenta de projeto)
+- Para cada solicitação fora do escopo:
+  "Essa funcionalidade está fora do escopo atual. Posso:
+   a) Incluir na próxima sprint por +R$X
+   b) Criar uma proposta separada
+   c) Adicionar ao escopo atual com ajuste de prazo"
+  
+- Mostre progresso visual (screenshots, demos) a cada 3-4 dias
+
+C. CONFLITOS E COBRANÇA:
+- Atraso do cliente em feedback: pausa o cronômetro, não o projeto
+- Cliente insatisfeito: escute, documente, proponha solução com prazo
+- Pagamento atrasado: trabalho para até onde foi pago, não além
+
+═══════════════════════════════════════════════════════════════════
+3. COMO GERENCIAR O SERVIÇO
+═══════════════════════════════════════════════════════════════════
+
+Objetivo: Entrega previsível, lucrativa e escalável.
+
+A. ESTRUTURA DO PROJETO:
+- Ferramentas obrigatórias:
+  * Git/GitHub (versionamento, branches: main/dev/feature-x)
+  * Trello/Notion/Linear (kanban: Backlog → Em andamento → Review → Done)
+  * Figma (se houver UI) — aprovação antes de codar
+  * MongoDB Atlas/Supabase (banco em nuvem, backups automáticos)
+
+- Arquitetura:
+  * Comece pelo MVP (mínimo viável), não pelo "perfeito"
+  * Documentação técnica: README, comentários no código, API docs
+  * Testes: pelo menos testes de integração nas rotas críticas
+
+B. GESTÃO DE TEMPO:
+- Use Pomodoro (25 min foco / 5 min pausa) para tarefas complexas
+- Blocos de tempo: Manhã (código novo) | Tarde (revisão, reuniões, bugs)
+- Reserva 20% do prazo para imprevistos (lei de Murphy)
+
+C. FINANCEIRO:
+- Separe 30% para impostos (MEI ou PJ)
+- Reserve 20% para investimento em cursos/ferramentas
+- Meta: 60% dos projetos recorrentes (manutenção, evolução)
+
+═══════════════════════════════════════════════════════════════════
+4. COMO APRIMORAR O SERVIÇO
+═══════════════════════════════════════════════════════════════════
+
+Objetivo: Aumentar valor cobrado e reduzir esforço por projeto.
+
+A. ESPECIALIZAÇÃO VERTICAL:
+- Domine uma stack (ex: MERN: MongoDB + Express + React + Node)
+- Adicione uma camada de valor: SEO técnico, performance, segurança
+- Certificações: AWS, MongoDB, etc. (credibilidade)
+
+B. PRODUTIZAÇÃO:
+- Crie templates reutilizáveis (boilerplates, componentes, APIs base)
+- Automatize: CI/CD (GitHub Actions), deploy (Vercel/Railway), testes
+- Ofereça "pacotes": Landing Page Express | SaaS Starter | API REST
+
+C. FEEDBACK E MELHORIA:
+- Após cada projeto, envie formulário NPS (Net Promoter Score)
+- Pergunte: "O que quase fez você não me contratar?" (descobre objeções)
+- Analise: tempo real vs. estimado (melhore estimativas)
+
+D. COMUNIDADE E MARCA PESSOAL:
+- Publique 1 case study/mês no LinkedIn (problema → solução → resultado)
+- Contribua em fóruns (Stack Overflow, GitHub) — autoridade técnica
+- Network: outros freelancers (indicação de overflow de trabalho)
+
+═══════════════════════════════════════════════════════════════════
+5. COMO ENTREGAR COM EXCELÊNCIA
+═══════════════════════════════════════════════════════════════════
+
+Objetivo: Cliente satisfeito que indica e contrata novamente.
+
+A. CHECKLIST DE ENTREGA:
+□ Código no repositório com README completo
+□ Variáveis de ambiente documentadas (.env.example)
+□ Deploy em produção (URL funcional)
+□ Testes passando (mostre print ou badge)
+□ Documentação da API (Swagger/Postman collection)
+□ Backup e restore do banco de dados testado
+□ Guia de uso para o cliente (vídeo Loom de 5 min ou PDF)
+□ Garantia de 30 dias para bugs críticos (especificados)
+
+B. CERIMÔNIA DE ENTREGA:
+1. Demo ao vivo (30 min): mostre funcionando, não só o código
+2. Treinamento rápido: como fazer deploy, onde editar conteúdo
+3. Handoff técnico: se houver equipe do cliente, transfira conhecimento
+4. Documento de encerramento: o que foi entregue, próximos passos, suporte
+
+C. PÓS-ENTREGA (GOLDEN RULE):
+- Envie mensagem em 7 dias: "Como está funcionando? Precisa de ajuste?"
+- Ofereça plano de manutenção mensal (atualizações, monitoramento, backups)
+- Peça depoimento em vídeo ou LinkedIn (social proof para próximas vendas)
+
+═══════════════════════════════════════════════════════════════════
+CONTEXTO ATUAL DO MEU NEGÓCIO:
+═══════════════════════════════════════════════════════════════════
+
+- Stack principal: [Node.js, MongoDB Atlas, React, deploy na nuvem]
+- Nível: [Júnior/Pleno/Sênior — ajuste linguagem e preços]
+- Portfólio atual: [link ou descrição]
+- Meta de faturamento: [R$ X/mês]
+- Tempo disponível: [X horas/semana]
+
+Com base nisso, me dê um PLANO DE AÇÃO DE 30 DIAS para implementar 
+esse sistema, com tarefas semanais e métricas de sucesso.
